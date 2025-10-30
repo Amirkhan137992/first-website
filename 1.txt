@@ -1,1 +1,14 @@
 these is my 1st file
+
+
+
+git init(to add git repository)
+git add .(to add all files )
+or
+git add 1.txt(to add specefic file)
+and to commit
+git commit -m "initial commit"
+
+
+UI
+new line added
