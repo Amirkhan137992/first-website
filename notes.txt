@@ -1,0 +1,18 @@
+**Project Planning Notes: California Housing Price Prediction**
+
+**Version 1.0 (Initial Draft)**
+
+Goals:
+1. Data Ingestion aur Cleaning (Missing values aur Outliers ko check karna).
+2. Exploratory Data Analysis (EDA) - Feature Distributions aur Correlation dekhna.
+3. Baseline Model (Simple Linear Regression) ka use karna.
+4. Final Model: Random Forest Regressor ko implement karna.
+
+**Current Issues:**
+- 'ocean_proximity' column ko numerical format mein badalna hai (One-Hot Encoding zaroori hai).
+- 'median_income' column mein kuch outliers ho sakte hain, jinko standardisation ya scaling se pehle check karna hoga.
+- Model evaluation ke liye RMSE (Root Mean Squared Error) ko main metric rakhenge.
+
+**Next Steps (Focus Area):**
+- Feature Engineering par zyada dhyaan dena hai.
+- Final Model ko hyperparameter tuning karke improve karna hai.
